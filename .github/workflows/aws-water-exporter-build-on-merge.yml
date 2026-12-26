@@ -64,7 +64,7 @@ jobs:
       id-token: write
     steps:
       - name: Push Multi-Arch Manifest
-        uses: grafana/shared-workflows/actions/docker-import-digests-push-manifest@b99aaefe514b9e1623eadbfa0da38f1e02a19d10 # docker-import-digests-push-manifest/v1.0
+        uses: grafana/shared-workflows/actions/docker-import-digests-push-manifest@e0310dc3474bc32635512d4272a8ec6daaa5cc4a # docker-import-digests-push-manifest/v1.1
         with:
           gar-environment: prod
           images: ${{ needs.build-and-export-digest.outputs.images }}
